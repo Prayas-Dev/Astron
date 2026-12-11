@@ -1,0 +1,34 @@
+[synonyms]
+launch = "open"
+start = "open"
+run = "open"
+
+[[rules]]
+name = "open_app"
+tool = "app.open"
+patterns = ["open {app}"]
+
+[[rules]]
+name = "close_app"
+tool = "app.close"
+patterns = ["close {app}", "quit {app}"]
+
+[[rules]]
+name = "list_windows"
+tool = "window.list"
+patterns = ["list windows", "show windows"]
+
+[[rules]]
+name = "switch_workspace"
+tool = "workspace.switch"
+patterns = ["go to workspace {n:int}", "switch to workspace {n:int}", "workspace {n:int}"]
+
+[[rules]]
+name = "set_volume"
+tool = "volume.set"
+patterns = ["set volume to {percent:int}", "volume {percent:int}"]
+
+[[rules]]
+name = "take_screenshot"
+tool = "screenshot.take"
+patterns = ["take screenshot", "screenshot"]
